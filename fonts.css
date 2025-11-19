@@ -1,0 +1,21 @@
+/* Shared fonts for pages (Playfair Display for Latin, Amiri for Arabic) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Amiri&display=swap');
+
+.auth-font {
+  font-family: 'Playfair Display', 'Amiri', serif;
+}
+
+.auth-font h1,
+.auth-font h2,
+.auth-font h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.2px;
+}
+
+.auth-font :lang(ar) {
+  font-family: 'Amiri', 'Playfair Display', serif;
+}
+
+.auth-font label {
+  font-weight: 600;
+}

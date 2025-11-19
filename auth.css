@@ -1,0 +1,28 @@
+/* Vintage-style font for auth page
+   - Playfair Display for Latin (vintage serif)
+   - Amiri for Arabic (classic Arabic serif)
+   The :lang(ar) selector ensures Arabic text uses Amiri while Latin falls back to Playfair.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Amiri&display=swap');
+
+.auth-font {
+  font-family: 'Playfair Display', 'Amiri', serif;
+}
+
+/* Ensure headings keep a vintage feel */
+.auth-font h1,
+.auth-font h2,
+.auth-font h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.2px;
+}
+
+/* Arabic text should use Amiri for better Arabic typography */
+.auth-font :lang(ar) {
+  font-family: 'Amiri', 'Playfair Display', serif;
+}
+
+/* Small tweak to form labels for a softer vintage look */
+.auth-font label {
+  font-weight: 600;
+}
